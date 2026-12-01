@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.mypy_cache/
+generated_data/
+data_generator.py
+data_exporter.py
